@@ -870,7 +870,7 @@ working_visualisations = {{
     energy_source =
     {
       type = "electric",
-      buffer_capacity = "1MW",
+      buffer_capacity = "5.8MW",
       usage_priority = "tertiary",
       input_flow_limit = "0kW",
       output_flow_limit = "5.8MW"
