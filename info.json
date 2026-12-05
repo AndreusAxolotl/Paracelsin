@@ -1,6 +1,6 @@
 {
   "name": "Paracelsin",
-  "version": "1.13.3",
+  "version": "1.13.4",
   "title": "Paracelsin",
   "author": "AndreusAxolotl",
   "homepage": "https://github.com/AndreusAxolotl/Paracelsin",
@@ -12,7 +12,7 @@
     "Paracelsin-Graphics = 1.13.0",
     "PlanetsLib >= 1.21.3",
     "SolarMatrix",
-    "Crystalline-Library >= 1.0.1",
+    "Crystalline-Library >= 1.0.2",
     "Accumulator-V2",
     "+ elevated-pipes",
     "Return-Inserter >= 1.0.2",

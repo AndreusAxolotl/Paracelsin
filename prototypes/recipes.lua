@@ -26,6 +26,8 @@ data:extend{
     },
     allow_productivity = true,
     categories = {"chemistry"},
+    subgroup = "paracelsin-processes",
+    order = "0",
     auto_recycle = true,
     main_product = "nitric-acid",
     crafting_machine_tint =
@@ -99,6 +101,7 @@ data:extend{
 {
     type = "recipe",
     name = "ammonia",
+    subgroup = "fluid-recipes",
     enabled = false,
     icon_size = 64,
     energy_required = 1.2,
@@ -613,7 +616,7 @@ data:extend{
         },
         results = {},
         energy_required=0.1,
-        subgroup="fluid",
+        subgroup="crylib-fluid-venting",
         hide_from_signal_gui = false
     },
 }

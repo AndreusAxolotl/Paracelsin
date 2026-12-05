@@ -62,6 +62,8 @@ end
 {
     type = "recipe",
     name = "aqua-regia",
+    subgroup = "paracelsin-processes",
+    order = "z",
     enabled = false,
     icon = "__Paracelsin-Graphics__/graphics/icons/aqua-regia.png",
     icon_size = 64,
