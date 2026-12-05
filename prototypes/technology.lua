@@ -323,6 +323,11 @@ data:extend {
       },
       {
         type = "change-recipe-productivity",
+        recipe = "concrete-from-calcium-sulfate",
+        change = 0.1
+      },
+      {
+        type = "change-recipe-productivity",
         recipe = "concrete-from-molten-iron",
         change = 0.1
       },
