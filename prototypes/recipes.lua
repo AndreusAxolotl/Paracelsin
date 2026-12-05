@@ -1,3 +1,15 @@
+local function generate_void_icons(fluid_icons)
+    local icons = fluid_icons
+    if not icons then return end
+
+    icons = table.deepcopy(icons)
+    table.insert(icons, 1, {
+        icon = "__core__/graphics/filter-blacklist.png",
+        icon_size = 101,
+    })
+    return icons
+end
+
 data:extend{
 {
     type = "recipe",
@@ -357,14 +369,14 @@ data:extend{
     icon = "__Paracelsin-Graphics__/graphics/icons/zinc-leaching.png",
     icon_size = 64,
     order = "l",
-    energy_required = 8,
+    energy_required = 4,
     ingredients = {
         {type = "fluid", name = "zinc-concentrate",   amount = 40},
         {type = "fluid", name = "nitric-acid",       amount = 20},
         {type = "item", name = "calcite",       amount = 5},
     },
     results = {
-        {type = "fluid", name = "dirty-zinc-solution", amount = 20},
+        {type = "fluid", name = "dirty-zinc-solution", amount = 40},
     },
     allow_productivity = true,
     allow_quality = false,
@@ -419,7 +431,7 @@ data:extend{
     enabled = false,
     icon = "__Paracelsin-Graphics__/graphics/icons/zinc-ore.png",
     icon_size = 64,
-    energy_required = 3.2,
+    energy_required = 4,
     ingredients = {
         {type = "fluid", name = "zinc-solution",   amount = 10},
         {type = "fluid", name = "heavy-oil",       amount = 10},
@@ -588,7 +600,25 @@ data:extend{
     allow_productivity = false,
     categories = {"electrochemistry"},
     auto_recycle = false,
-},}
+},
+{
+        type = "recipe",
+        name = "nitrogen-venting",
+        enabled = false,
+        hidden_in_factoriopedia = true,
+        icons = generate_void_icons({{icon = "__Paracelsin-Graphics__/graphics/icons/nitrogen.png", icon_size = 64}}),
+        categories = {"chemistry"},
+        ingredients = {
+            {type = "fluid",name = "nitrogen", amount=54},
+        },
+        results = {},
+        energy_required=0.1,
+        subgroup="fluid",
+        hide_from_signal_gui = false
+    },
+}
+
+
 if mods["quality"] then
 data:extend{
 {

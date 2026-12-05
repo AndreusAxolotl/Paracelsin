@@ -61,6 +61,10 @@ data:extend {
         type = "unlock-recipe",
         recipe = "cryovolcanic-mixture-separation"
       },
+      {
+        type = "unlock-recipe",
+        recipe = "nitrogen-venting"
+      },
     },
     prerequisites = vateritestuff,
     research_trigger =
