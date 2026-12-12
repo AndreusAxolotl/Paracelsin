@@ -1,4 +1,11 @@
 ---------------------------------------------------------------------------------------------------
+Version: 1.13.6
+Date: 2026-12-09
+  recycling recipes are annoying sometimes:
+
+  Fixes:
+    - Fixed recycling recipes for the echem plant, mech plant and pressure turbine when Muria is installed.
+---------------------------------------------------------------------------------------------------
 Version: 1.13.5
 Date: 2026-12-05
   i should stop forgetting:

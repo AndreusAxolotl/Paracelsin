@@ -12,6 +12,13 @@ if  mods["Muria"] then
   }
 table.insert(data.raw.recipe["mechanical-plant"].ingredients, {type = "item", name = "anti-corrosion-cladding",       amount = 5})
 table.insert(data.raw.recipe["electrochemical-plant"].ingredients, {type = "item", name = "anti-corrosion-cladding",       amount = 5})
+
+if mods["recycler"] then
+        local recycling = require("__recycler__.recycling")
+        recycling.generate_recycling_recipe(data.raw["recipe"]["pressure-turbine"])
+        recycling.generate_recycling_recipe(data.raw["recipe"]["electrochemical-plant"])
+        recycling.generate_recycling_recipe(data.raw["recipe"]["mechanical-plant"])
+    end
 end
 
 data.raw.planet["paracelsin"].platform_surface_render_parameters =
